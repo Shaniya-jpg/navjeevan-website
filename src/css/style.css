@@ -330,3 +330,85 @@ body {
     }
 
 }
+.language-switcher {
+    display: inline-flex;
+    align-items: center;
+    flex: 0 0 auto;
+    width: fit-content;
+    padding: 3px;
+    margin-left: 12px;
+    border: 1px solid #ddd;
+    border-radius: 30px;
+    background: #fff;
+    gap: 3px;
+}
+
+.language-switcher button {
+    border: none;
+    background: transparent;
+    color: #333;
+    padding: 6px 11px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 1.4;
+    white-space: nowrap;
+    transition: 0.3s ease;
+}
+
+.language-switcher button.active {
+    background: #941f30;
+    color: white;
+}
+/* Hide Google's default translation toolbar */
+.goog-te-banner-frame,
+.goog-te-gadget,
+.skiptranslate {
+    display: none !important;
+}
+
+body {
+    top: 0 !important;
+}
+/* Language switcher size fix */
+.navbar .language-switcher {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: auto !important;
+    height: 44px !important;
+    min-height: 44px !important;
+    padding: 3px !important;
+    margin: 0 0 0 12px !important;
+    gap: 3px !important;
+    border: 1px solid #ddd;
+    border-radius: 25px;
+    flex-shrink: 0;
+}
+
+.navbar .language-switcher button {
+    height: 36px !important;
+    padding: 0 12px !important;
+    margin: 0 !important;
+    font-size: 13px !important;
+    line-height: 36px !important;
+    border-radius: 20px;
+    white-space: nowrap;
+}
+/* Hide Google Translate toolbar */
+.goog-te-banner-frame {
+    display: none !important;
+}
+
+body {
+    top: 0 !important;
+}
+
+.goog-te-gadget {
+    font-size: 0 !important;
+}
+
+.skiptranslate iframe {
+    visibility: hidden !important;
+}

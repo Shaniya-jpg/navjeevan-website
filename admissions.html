@@ -445,6 +445,66 @@
                 padding: 25px 20px;
             }
         }
+        .language-switcher {
+    display: inline-flex;
+    align-items: center;
+    flex: 0 0 auto;
+    width: fit-content;
+    padding: 4px;
+    margin-left: 15px;
+    border: 1px solid #ddd;
+    border-radius: 30px;
+    background: #fff;
+    gap: 4px;
+}
+
+.language-switcher button {
+    border: none;
+    background: transparent;
+    color: #333;
+    padding: 8px 13px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+    white-space: nowrap;
+    transition: 0.3s ease;
+}
+
+.language-switcher button.active {
+    background: #941f30;
+    color: white;
+}
+
+.language-switcher button:hover {
+    background: #f1e3e6;
+    color: #941f30;
+}
+
+.language-switcher button.active:hover {
+    background: #941f30;
+    color: white;
+}
+/* Hide Google Translate toolbar */
+iframe.goog-te-banner-frame,
+.goog-te-banner-frame.skiptranslate {
+    display: none !important;
+    visibility: hidden !important;
+    height: 0 !important;
+}
+
+body {
+    top: 0 !important;
+}
+
+html {
+    margin-top: 0 !important;
+}
+
+#goog-gt-tt,
+.goog-te-balloon-frame {
+    display: none !important;
+}
     </style>
 </head>
 
@@ -478,21 +538,7 @@
                     <a class="nav-link" href="index.html">Home</a>
                 </li>
 
-                <!-- ABOUT US -->
-                <li class="nav-item dropdown">
-                    <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">
-                        About Us
-                    </a>
-
-                    <ul class="dropdown-menu">
-                        <li><a class="dropdown-item" href="about-neet.html">About NEET Academy</a></li>
-                        <li><a class="dropdown-item" href="about-rbse.html">About RBSE School</a></li>
-                        <li><a class="dropdown-item" href="about-kautilya.html">About Kautilya Academy</a></li>
-                        <li><a class="dropdown-item" href="about-cbse.html">About CBSE Academy</a></li>
-                        <li><a class="dropdown-item" href="about-defence.html">About Defence Academy</a></li>
-                        <li><a class="dropdown-item" href="about-college.html">About Science College</a></li>
-                    </ul>
-                </li>
+                
 
                 <!-- INSTITUTIONS -->
                 <li class="nav-item dropdown">
@@ -522,6 +568,7 @@
                         <li><a class="dropdown-item" href="about-rbse.html">RBSE School</a></li>
                         <li><a class="dropdown-item" href="about-defence.html">Defence Academy</a></li>
                     </ul>
+                    
                 </li>
 
                 <!-- NEWS & MEDIA -->
@@ -568,6 +615,20 @@
                 </li>
 
             </ul>
+            <div class="language-switcher notranslate" translate="no">
+    <button type="button"
+            id="englishBtn"
+            class="active"
+            onclick="changeLanguage('en')">
+        English
+    </button>
+
+    <button type="button"
+            id="hindiBtn"
+            onclick="changeLanguage('hi')">
+        हिन्दी
+    </button>
+</div>
         </div>
     </div>
 </nav>
@@ -947,6 +1008,9 @@
 
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script type="module" src="/src/js/main.js"></script>
+<div id="google_translate_element" style="display:none;"></div>
 
+<script type="module" src="/src/js/translate.js"></script>
 </body>
 </html>

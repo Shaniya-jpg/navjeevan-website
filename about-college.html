@@ -25,6 +25,20 @@
             <a href="#features">Why Choose Us</a>
             <a href="#admissions" class="neet-nav-btn">Admissions Enquiry</a>
         </div>
+        <div class="language-switcher notranslate" translate="no">
+    <button type="button"
+            id="englishBtn"
+            class="active"
+            onclick="changeLanguage('en')">
+        English
+    </button>
+
+    <button type="button"
+            id="hindiBtn"
+            onclick="changeLanguage('hi')">
+        हिन्दी
+    </button>
+</div>
     </div>
 </nav>
 
@@ -269,5 +283,8 @@
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 <script type="module" src="/src/js/enquiry.js"></script>
+<div id="google_translate_element" style="display:none;"></div>
+
+<script type="module" src="/src/js/translate.js"></script>
 </body>
 </html>
