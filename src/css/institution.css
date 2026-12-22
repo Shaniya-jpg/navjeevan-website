@@ -1,0 +1,1215 @@
+
+/* INSTITUTION ABOUT PAGES */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #292929;
+    background: #fff;
+}
+
+.institute-nav {
+    background: #fff;
+    padding: 15px 0;
+    box-shadow: 0 2px 12px rgba(0,0,0,.08);
+}
+
+.institute-nav .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.institute-nav img {
+    max-width: 230px;
+    max-height: 65px;
+    object-fit: contain;
+}
+
+.institute-nav a {
+    color: #b51f2e;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.institute-hero {
+    min-height: 380px;
+    background: linear-gradient(110deg, #79121e, #c72b38);
+    color: white;
+    display: flex;
+    align-items: center;
+    padding: 65px 0;
+}
+
+.institute-hero .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.hero-text {
+    max-width: 680px;
+}
+
+.hero-text span {
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.hero-text h1 {
+    font-size: clamp(34px, 5vw, 55px);
+    font-weight: 800;
+    margin: 20px 0;
+}
+
+.hero-text p {
+    font-size: 18px;
+    line-height: 1.7;
+    opacity: .95;
+}
+
+.hero-logo {
+    width: 190px;
+    height: 190px;
+    background: white;
+    border-radius: 50%;
+    padding: 18px;
+    object-fit: contain;
+}
+
+.institute-btn {
+    display: inline-block;
+    background: white;
+    color: #b51f2e;
+    padding: 13px 25px;
+    border-radius: 5px;
+    margin-top: 22px;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.institute-btn:hover {
+    background: #f2eeee;
+    color: #801522;
+}
+
+.institute-section {
+    padding: 75px 0;
+}
+
+.institute-section.light {
+    background: #f8f8f8;
+}
+
+.institute-container {
+    width: 90%;
+    max-width: 1150px;
+    margin: auto;
+}
+
+.section-label {
+    color: #b51f2e;
+    font-size: 13px;
+    letter-spacing: 2px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.institute-section h2 {
+    font-size: 34px;
+    font-weight: 800;
+    margin: 12px 0 22px;
+}
+
+.institute-section p {
+    font-size: 16px;
+    color: #666;
+    line-height: 1.9;
+    margin-bottom: 16px;
+}
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-top: 35px;
+}
+
+.feature-card {
+    background: white;
+    padding: 28px;
+    border-radius: 10px;
+    box-shadow: 0 4px 18px rgba(0,0,0,.06);
+    border-bottom: 3px solid #b51f2e;
+}
+
+.feature-card i {
+    font-size: 30px;
+    color: #b51f2e;
+}
+
+.feature-card h3 {
+    font-size: 19px;
+    margin: 15px 0 10px;
+}
+
+.feature-card p {
+    font-size: 14px;
+    margin: 0;
+}
+
+.course-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.course-item {
+    background: white;
+    padding: 18px;
+    border-radius: 8px;
+    border-left: 4px solid #b51f2e;
+    font-weight: 600;
+}
+
+.institute-footer {
+    background: #202020;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+.institute-footer p {
+    color: #ccc;
+    margin: 10px 0 0;
+    font-size: 14px;
+}
+
+.institute-footer a {
+    color: white;
+    text-decoration: none;
+}
+
+@media(max-width: 768px) {
+    .institute-hero .container {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    .hero-logo {
+        width: 135px;
+        height: 135px;
+    }
+
+    .feature-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .course-list {
+        grid-template-columns: 1fr;
+    }
+
+    .institute-section {
+        padding: 50px 0;
+    }
+
+    .institute-section h2 {
+        font-size: 28px;
+    }
+
+    .institute-nav img {
+        max-width: 170px;
+    }
+}
+
+/* ==========================
+   ADMISSIONS ENQUIRY SECTION
+========================== */
+
+.enquiry-section {
+    background: #f4f5f7;
+    padding: 85px 5%;
+}
+
+.enquiry-wrapper {
+    max-width: 1250px;
+    margin: auto;
+    background: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.08);
+}
+
+.enquiry-heading {
+    background: #17243d;
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+    border-bottom: 5px solid #b32635;
+}
+
+.enquiry-heading span {
+    color: #e8aeb4;
+    font-size: 13px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.enquiry-heading h2 {
+    font-size: clamp(27px, 4vw, 40px);
+    margin: 12px 0;
+    font-weight: 700;
+}
+
+.enquiry-heading p {
+    color: #d5d9e2;
+    margin: 0;
+}
+
+.enquiry-form {
+    background: #ffffff;
+    padding: 45px;
+}
+
+.enquiry-form .form-control,
+.enquiry-form .form-select {
+    min-height: 56px;
+    border: 1px solid #d9dee8;
+    border-radius: 6px;
+    padding: 14px 18px;
+    margin-bottom: 20px;
+    font-size: 15px;
+    box-shadow: none;
+}
+
+.enquiry-form .form-control:focus,
+.enquiry-form .form-select:focus {
+    border-color: #b32635;
+    box-shadow: 0 0 0 3px rgba(179, 38, 53, 0.1);
+}
+
+.enquiry-form label {
+    color: #17243d;
+    font-weight: 600;
+    margin-bottom: 9px;
+}
+
+.enquiry-submit {
+    background: #b32635;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    padding: 15px 45px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.enquiry-submit:hover {
+    background: #17243d;
+    transform: translateY(-2px);
+}
+
+.enquiry-note {
+    color: #777;
+    font-size: 13px;
+    margin-top: 20px;
+}
+
+#formMessage {
+    display: none;
+    background: #edf7ee;
+    color: #246b35;
+    padding: 14px;
+    border-radius: 6px;
+    margin-top: 20px;
+}
+
+#formMessage.show {
+    display: block;
+}
+
+@media (max-width: 768px) {
+    .enquiry-section {
+        padding: 50px 5%;
+    }
+
+    .enquiry-form {
+        padding: 25px 18px;
+    }
+
+    .enquiry-heading {
+        padding: 35px 18px;
+    }
+}
+
+/* =====================================
+   NAVJEEVAN NEET ACADEMY PAGE
+===================================== */
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #252b36;
+    margin: 0;
+}
+
+.neet-container {
+    width: 88%;
+    max-width: 1250px;
+    margin: auto;
+}
+
+/* NAVBAR */
+
+.neet-navbar {
+    background: #fff;
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.07);
+}
+
+.neet-nav-container {
+    width: 90%;
+    max-width: 1400px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+}
+
+.neet-brand img {
+    width: 250px;
+    max-width: 100%;
+    height: auto;
+}
+
+.neet-nav-links {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.neet-nav-links a {
+    text-decoration: none;
+    color: #26334a;
+    font-size: 13px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.neet-nav-links a:hover {
+    color: #b32635;
+}
+
+.neet-nav-links .neet-nav-btn {
+    background: #b32635;
+    color: white;
+    padding: 12px 19px;
+    border-radius: 4px;
+}
+
+/* HERO */
+
+.neet-hero {
+    min-height: 620px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    background:
+        linear-gradient(90deg,
+        rgba(15, 27, 48, 0.92),
+        rgba(15, 27, 48, 0.65),
+        rgba(15, 27, 48, 0.25)),
+        url('/src/assets/hero.jpg') center/cover no-repeat;
+    color: white;
+}
+
+.neet-hero-content {
+    width: 88%;
+    max-width: 1250px;
+    margin: auto;
+    position: relative;
+    z-index: 2;
+    padding: 90px 0;
+}
+
+.neet-eyebrow {
+    color: #f1c3c7;
+    letter-spacing: 4px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.neet-hero h1 {
+    font-size: clamp(42px, 6vw, 76px);
+    line-height: 1.18;
+    font-weight: 800;
+    margin: 22px 0;
+    max-width: 850px;
+}
+
+.neet-hero-content p {
+    font-size: 17px;
+    line-height: 1.9;
+    color: #e5e8ee;
+    max-width: 630px;
+}
+
+.neet-hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 35px;
+}
+
+.neet-primary-btn,
+.neet-outline-btn {
+    display: inline-block;
+    padding: 15px 25px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+.neet-primary-btn {
+    background: #b32635;
+    color: white;
+}
+
+.neet-primary-btn:hover {
+    background: #8f1d29;
+    color: white;
+    transform: translateY(-3px);
+}
+
+.neet-outline-btn {
+    color: white;
+    border: 1px solid white;
+}
+
+.neet-outline-btn:hover {
+    background: white;
+    color: #17243d;
+}
+
+.neet-hero-bottom {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 18px 6%;
+    background: rgba(12, 23, 41, 0.65);
+    display: flex;
+    justify-content: space-between;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+/* ABOUT */
+
+.neet-section {
+    padding: 100px 0;
+    background: white;
+}
+
+.neet-about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 75px;
+}
+
+.neet-about-image {
+    position: relative;
+}
+
+.neet-about-image img {
+    width: 100%;
+    height: 470px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.neet-image-label {
+    position: absolute;
+    right: -20px;
+    bottom: -25px;
+    background: #b32635;
+    color: white;
+    padding: 20px 28px;
+    min-width: 210px;
+}
+
+.neet-image-label span {
+    font-size: 25px;
+    font-weight: 700;
+}
+
+.neet-image-label p {
+    margin: 5px 0 0;
+    font-size: 14px;
+}
+
+.neet-section-label {
+    color: #b32635;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.neet-about-content h2,
+.neet-section-heading h2 {
+    font-size: clamp(29px, 4vw, 43px);
+    color: #17243d;
+    font-weight: 700;
+    margin: 17px 0 25px;
+    line-height: 1.35;
+}
+
+.neet-about-content p {
+    color: #626b78;
+    line-height: 1.95;
+    font-size: 14px;
+    margin-bottom: 16px;
+}
+
+.neet-text-link {
+    color: #b32635;
+    text-decoration: none;
+    font-weight: 600;
+    display: inline-block;
+    margin-top: 12px;
+}
+
+/* HIGHLIGHTS */
+
+.neet-highlights {
+    background: #f4f5f7;
+    padding: 90px 0;
+}
+
+.neet-highlight-heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.neet-highlight-heading span,
+.neet-approach-heading span {
+    color: #b32635;
+    letter-spacing: 3px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.neet-highlight-heading h2 {
+    font-size: clamp(28px, 4vw, 40px);
+    font-weight: 700;
+    color: #17243d;
+    margin-top: 15px;
+}
+
+.neet-highlight-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.neet-highlight-card {
+    background: white;
+    padding: 32px 25px;
+    border-radius: 5px;
+    border-bottom: 3px solid transparent;
+    transition: 0.3s;
+}
+
+.neet-highlight-card:hover {
+    transform: translateY(-8px);
+    border-bottom-color: #b32635;
+    box-shadow: 0 12px 25px rgba(0,0,0,0.07);
+}
+
+.neet-highlight-icon {
+    width: 48px;
+    height: 48px;
+    display: grid;
+    place-items: center;
+    background: #f8e9eb;
+    color: #b32635;
+    font-weight: 700;
+    border-radius: 50%;
+    margin-bottom: 22px;
+}
+
+.neet-highlight-card h3 {
+    font-size: 18px;
+    color: #17243d;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.neet-highlight-card p {
+    color: #69717d;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+/* COURSES */
+
+.neet-section-heading {
+    max-width: 750px;
+    margin: 0 auto 50px;
+    text-align: center;
+}
+
+.neet-section-heading p {
+    color: #707987;
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+.neet-course-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.neet-course-card {
+    padding: 30px 25px;
+    border: 1px solid #e7e8ec;
+    border-radius: 5px;
+    transition: 0.3s;
+    position: relative;
+}
+
+.neet-course-card:hover {
+    border-color: #b32635;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.07);
+    transform: translateY(-5px);
+}
+
+.neet-course-card > span {
+    color: #b32635;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.neet-course-card h3 {
+    font-size: 22px;
+    color: #17243d;
+    font-weight: 700;
+    margin: 22px 0 15px;
+}
+
+.neet-course-card p {
+    color: #69717d;
+    font-size: 13px;
+    line-height: 1.9;
+    min-height: 120px;
+}
+
+.neet-course-card a {
+    color: #b32635;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.neet-small-note {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 12px;
+    color: #888;
+}
+
+/* TEACHING APPROACH */
+
+.neet-approach {
+    background: #17243d;
+    color: white;
+    padding: 100px 0;
+}
+
+.neet-approach-heading {
+    max-width: 700px;
+    margin-bottom: 55px;
+}
+
+.neet-approach-heading h2 {
+    font-size: clamp(30px, 4vw, 44px);
+    font-weight: 700;
+    margin: 17px 0;
+}
+
+.neet-approach-heading p {
+    color: #cbd1dc;
+    line-height: 1.9;
+    font-size: 14px;
+}
+
+.neet-approach-list {
+    border-top: 1px solid #425069;
+}
+
+.neet-approach-item {
+    display: grid;
+    grid-template-columns: 70px 1fr;
+    gap: 25px;
+    padding: 30px 0;
+    border-bottom: 1px solid #425069;
+}
+
+.neet-approach-item > span {
+    color: #e1a1a8;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.neet-approach-item h3 {
+    font-size: 19px;
+    font-weight: 600;
+}
+
+.neet-approach-item p {
+    color: #cbd1dc;
+    font-size: 13px;
+    line-height: 1.9;
+    max-width: 850px;
+    margin: 10px 0 0;
+}
+
+/* STUDENT SUPPORT */
+
+.neet-student-support {
+    padding: 100px 0;
+    background: #f5f6f8;
+}
+
+.neet-student-support .neet-container {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 70px;
+    align-items: center;
+}
+
+.neet-support-content > span {
+    color: #b32635;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.neet-support-content h2 {
+    color: #17243d;
+    font-size: clamp(30px, 4vw, 42px);
+    font-weight: 700;
+    margin: 18px 0;
+}
+
+.neet-support-content p,
+.neet-support-content li {
+    color: #667080;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.neet-support-content ul {
+    padding-left: 20px;
+    margin: 25px 0;
+}
+
+.neet-support-content li {
+    margin-bottom: 10px;
+}
+
+.neet-support-visual {
+    background: #b32635;
+    padding: 35px;
+    border-radius: 6px;
+}
+
+.neet-support-box {
+    border: 1px solid rgba(255,255,255,0.4);
+    padding: 35px;
+    color: white;
+}
+
+.neet-support-box > span {
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.neet-support-stat {
+    font-size: 36px;
+    font-weight: 700;
+    padding: 12px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.25);
+}
+
+/* VISION */
+
+.neet-vision {
+    background: #fff;
+    padding: 90px 0;
+    text-align: center;
+}
+
+.neet-vision .neet-container {
+    max-width: 850px;
+}
+
+.neet-vision span {
+    color: #b32635;
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: 700;
+}
+
+.neet-vision h2 {
+    font-size: clamp(29px, 4vw, 43px);
+    color: #17243d;
+    font-weight: 700;
+    margin: 20px 0;
+}
+
+.neet-vision p {
+    color: #69717d;
+    font-size: 14px;
+    line-height: 2;
+}
+
+/* ENQUIRY */
+
+.enquiry-section {
+    background: #f4f5f7;
+    padding: 85px 5%;
+}
+
+.enquiry-wrapper {
+    max-width: 1250px;
+    margin: auto;
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 12px 40px rgba(0,0,0,0.08);
+}
+
+.enquiry-heading {
+    background: #17243d;
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+    border-bottom: 5px solid #b32635;
+}
+
+.enquiry-heading span {
+    color: #e8aeb4;
+    font-size: 12px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.enquiry-heading h2 {
+    font-size: clamp(25px, 4vw, 38px);
+    margin: 12px 0;
+    font-weight: 700;
+}
+
+.enquiry-heading p {
+    color: #d5d9e2;
+    margin: 0;
+}
+
+.enquiry-form {
+    padding: 45px;
+}
+
+.enquiry-form .form-control,
+.enquiry-form .form-select {
+    min-height: 55px;
+    border: 1px solid #d9dee8;
+    border-radius: 5px;
+    padding: 13px 17px;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+.enquiry-form .form-control:focus,
+.enquiry-form .form-select:focus {
+    border-color: #b32635;
+    box-shadow: 0 0 0 3px rgba(179,38,53,0.1);
+}
+
+.enquiry-form label {
+    color: #17243d;
+    font-weight: 600;
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+.enquiry-submit {
+    background: #b32635;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 15px 40px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.enquiry-submit:hover {
+    background: #17243d;
+}
+
+.enquiry-note {
+    color: #777;
+    font-size: 12px;
+}
+
+#formMessage {
+    display: none;
+    background: #edf7ee;
+    color: #246b35;
+    padding: 14px;
+    border-radius: 5px;
+    margin-top: 20px;
+}
+
+#formMessage.show {
+    display: block;
+}
+
+/* FOOTER */
+
+.neet-footer {
+    background: #111d31;
+    color: white;
+    padding: 65px 0 20px;
+}
+
+.neet-footer-grid {
+    display: grid;
+    grid-template-columns: 1.4fr 0.8fr 1fr;
+    gap: 60px;
+    padding-bottom: 45px;
+}
+
+.neet-footer-grid img {
+    width: 240px;
+    background: white;
+    padding: 8px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+}
+
+.neet-footer-grid p {
+    color: #bdc5d2;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.neet-footer-grid h4 {
+    font-size: 17px;
+    margin-bottom: 22px;
+}
+
+.neet-footer-grid a {
+    display: block;
+    color: #bdc5d2;
+    text-decoration: none;
+    font-size: 13px;
+    margin-bottom: 13px;
+}
+
+.neet-footer-grid a:hover {
+    color: #e8aeb4;
+}
+
+.neet-footer-bottom {
+    border-top: 1px solid #344158;
+    padding-top: 20px;
+    text-align: center;
+    color: #aab3c2;
+    font-size: 12px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1000px) {
+
+    .neet-nav-links {
+        gap: 14px;
+    }
+
+    .neet-nav-links a {
+        font-size: 11px;
+    }
+
+    .neet-highlight-grid,
+    .neet-course-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .neet-about-grid {
+        gap: 40px;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .neet-nav-container {
+        flex-direction: column;
+    }
+
+    .neet-nav-links {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .neet-hero {
+        min-height: 550px;
+    }
+
+    .neet-hero h1 {
+        font-size: 42px;
+    }
+
+    .neet-hero-bottom {
+        font-size: 9px;
+    }
+
+    .neet-about-grid,
+    .neet-student-support .neet-container {
+        grid-template-columns: 1fr;
+    }
+
+    .neet-about-image img {
+        height: 330px;
+    }
+
+    .neet-highlight-grid,
+    .neet-course-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .neet-course-card p {
+        min-height: auto;
+    }
+
+    .neet-approach-item {
+        grid-template-columns: 40px 1fr;
+        gap: 15px;
+    }
+
+    .neet-footer-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .enquiry-form {
+        padding: 25px 18px;
+    }
+}
+
+/* =====================================
+   RBSE INSTITUTE PAGE IMPROVEMENTS
+===================================== */
+
+.institute-hero .institute-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.institute-hero .hero-text {
+    flex: 1;
+}
+
+/* Horizontal logo styling */
+.institute-hero .hero-logo {
+    width: 260px;
+    height: auto;
+    max-height: 120px;
+    background: white;
+    border-radius: 8px;
+    padding: 20px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+/* =====================================
+   FEATURE CARDS
+===================================== */
+
+.feature-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.09);
+}
+
+/* =====================================
+   RESPONSIVE RBSE PAGE
+===================================== */
+
+@media (max-width: 768px) {
+
+    .institute-hero .institute-container {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    .institute-hero .hero-logo {
+        width: 220px;
+        max-height: 100px;
+    }
+
+    .hero-text {
+        width: 100%;
+    }
+
+    .institute-section {
+        padding: 50px 0;
+    }
+
+    .institute-section h2 {
+        font-size: 28px;
+    }
+
+    .feature-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .enquiry-form {
+        padding: 25px 18px;
+    }
+
+    .institute-nav .container {
+        gap: 15px;
+    }
+
+    .institute-nav img {
+        max-width: 150px;
+    }
+}
+/* Defence logo only */
+.defence-page .neet-brand img {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+}
