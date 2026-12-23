@@ -15,8 +15,8 @@ export default defineConfig({
                 college: resolve(__dirname, 'about-college.html'),
                 news: resolve(__dirname, 'in-news.html'),
                 feedback: resolve(__dirname, 'feedback.html'),
-                admissions: resolve(__dirname, 'admissions.html')
-                recruitment: resolve(__dirname, 'recruitment.html'),
+                admissions: resolve(__dirname, 'admissions.html'),
+                recruitment: resolve(__dirname, 'recruitment.html')
             }
         }
     }
