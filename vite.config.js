@@ -16,6 +16,7 @@ export default defineConfig({
                 news: resolve(__dirname, 'in-news.html'),
                 feedback: resolve(__dirname, 'feedback.html'),
                 admissions: resolve(__dirname, 'admissions.html')
+                recruitment: resolve(__dirname, 'recruitment.html'),
             }
         }
     }
